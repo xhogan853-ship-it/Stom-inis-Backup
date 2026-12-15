@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SCRIPT_CHAR_WEAPONS",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SCRIPT_CHAR_WEAPONS",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

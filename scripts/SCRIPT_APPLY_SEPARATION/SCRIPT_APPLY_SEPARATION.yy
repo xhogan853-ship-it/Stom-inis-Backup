@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SCRIPT_APPLY_SEPARATION",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SCRIPT_APPLY_SEPARATION",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

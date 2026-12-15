@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SCRIPT_BUILD_BOX_VB",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SCRIPT_BUILD_BOX_VB",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

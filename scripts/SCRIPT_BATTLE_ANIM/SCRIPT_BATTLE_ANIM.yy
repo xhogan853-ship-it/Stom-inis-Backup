@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SCRIPT_BATTLE_ANIM",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SCRIPT_BATTLE_ANIM",
+  "parent":{
+    "name":"Unused",
+    "path":"folders/Unused.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

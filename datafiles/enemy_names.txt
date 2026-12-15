@@ -1,0 +1,507 @@
+Arion Vale
+Seraphine Dawnstar
+Thalen Ironwood
+Lyra Mooncrest
+Kaelor Stormbrand
+Elowen Briarshade
+Darius Emberfall
+Mira Windwhisper
+Fenric Hollowblade
+Selene Frostveil
+Torin Ashbreaker
+Nyla Starforge
+Garrick Thornhelm
+Evelia Sunweaver
+Kaelith Silverstride
+Rowan Deepbrook
+Vespera Nightglen
+Thorne Blackbriar
+Aelira Brightwind
+Jarek Stonefury
+Liora Mistvale
+Corin Wolfstride
+Elara Thornsong
+Brannic Goldheart
+Sylvi Emberleaf
+Kaelen Frostborn
+Arwyn Shadowvale
+Toriel Flamecrest
+Nira Moonbloom
+Eldric Stormwatch
+Faela Greenwhisper
+Roran Steelthorn
+Ysolde Fairwind
+Keldric Ironmane
+Mirael Starbloom
+Tharos Emberhelm
+Lyria Frostpetal
+Garron Oakshield
+Selira Dawnsong
+Kaelor Nightwind
+Brynn Ashwood
+Elsinor Brighthelm
+Thalia Moonspire
+Corvin Stormroot
+Aelwyn Frostshade
+Toric Emberstride
+Nyssa Windpetal
+Eldran Thorncrest
+Faerin Starwhisper
+Rylas Ironbrook
+Veyra Sunpetal
+Kaedor Stormthorn
+Elsinia Frostcrest
+Thalen Oakstride
+Mirael Emberthorn
+Corwyn Nightcrest
+Aelira Moonthorn
+Toren Ashroot
+Nyriel Starcrest
+Eldric Frosthelm
+Faela Emberwind
+Roran Stormpetal
+Ysolde Thornwind
+Keldric Sunthorn
+Mirael Fostwind
+Tharos Oakhelm
+Lyria Embercrest
+Garron Stormthorn
+Selira Frostroot
+Kaelor Sunhelm
+Brynn Thorncrest
+Elsinor Emberwind
+Thalia Stormbloom
+Corvin Frostthorn
+Aelwyn Suncrest
+Toric Moonthorn
+Nyssa Emberhelm
+Eldran Stormcrest
+Faerin Frostbloom
+Rylas Sunthorn
+Veyra Emberthorn
+Kaedor Frostbloom
+Elsinia Sunhelm
+Thalen Stormroot
+Mirael Thornhelm
+Corwyn Emberthorn
+Aelira Frostpetal
+Toren Suncrest
+Nyriel Emberwind
+Eldric Stormhelm
+Faela Frostthorn
+Roran Sunbloom
+Ysolde Embercrest
+Keldric Stormbloom
+Mirael Frostthorn
+Tharos Sunhelm
+Lyria Stormthrn
+Garron Frosthelm
+Selira Emberbloom
+Kaelor Stormcrest
+Vex
+Raze
+Kiro
+Nyx
+Strix
+Vorn
+Luma
+Hexa
+Dray
+Kade
+Alden
+Arin
+Bram
+Cade
+Darin
+Eron
+Fenn
+Galen
+Hale
+Ivor
+Joren
+Kael
+Lorin
+Marek
+Nolan
+Orin
+Perrin
+Quin
+Rylan
+Soren
+Tarin
+Ulric
+Varen
+Wren
+Xander
+Yorin
+Zane
+Alric
+Borin
+Corin
+Dalen
+Elden
+Faris
+Garron
+Harlan
+Isen
+Jarek
+Korin
+Larek
+Merrin
+Neris
+Orren
+Pavel
+Quill
+Riven
+Sylas
+Theron
+Ulan
+Varis
+Weylin
+Xavian
+Yaren
+Zorin
+Arden
+Bastien
+Calder
+Dorian
+Elric
+Falk
+Gideon
+Hector
+Ivan
+Jasper
+Kellan
+Luther
+Malric
+Nikolai
+Odin
+Percy
+Quade
+Rowan
+Stellan
+Tristan
+Uriah
+Victor
+Warren
+Xeno
+Yale
+Zeke
+Auron
+Brant
+Cyrus
+Dax
+Ember
+Flint
+Griff
+Harper
+Indra
+Jax
+Kade
+Lars
+Milo
+Nash
+Onyx
+Pierce
+Reed
+Slate
+Troy
+Vale
+Ari
+Beck
+Cian
+Drew
+Eli
+Finn
+Gray
+Hugo
+Ian
+Jude
+Kirk
+Leif
+Mack
+Noel
+Owen
+Pike
+Rhett
+Sean
+Theo
+Umar
+Vance
+Wade
+Zion
+Arlo
+Blake
+Cole
+Dean
+Evan
+Flynn
+Gabe
+Hayes
+Ira
+Joel
+Kyle
+Lane
+Miles
+Nico
+Omar
+Paul
+Rhys
+Seth
+Tyler
+Uri
+Viktor
+Will
+Zack
+Asher
+Brock
+Chase
+Derek
+Elias
+Felix
+Grant
+Hunter
+Isaac
+Jonah
+Kane
+Leo
+Mason
+Noah
+Oscar
+Preston
+Reese
+Shane
+Tate
+Ulysses
+Vaughn
+West
+Zane
+Axel
+Bryce
+Carter
+Drake
+Ethan
+Ford
+Graham
+Holden
+Jace
+Knox
+Logan
+Marcus
+Nate
+Orson
+Parker
+Roman
+Sawyer
+Trent
+Wes
+Zander
+Alec
+Bennett
+Clay
+Dominic
+Eric
+Frank
+Gavin
+Henry
+Julian
+Kevin
+Liam
+Martin
+Nathan
+Oliver
+Peter
+Quentin
+Ryan
+Samuel
+Thomas
+Vincent
+Walter
+Zachary
+Adrian
+Brian
+Charles
+Dylan
+Edward
+Frederick
+George
+Harry
+Jack
+Kenneth
+Louis
+Michael
+Nicholas
+Patrick
+Robert
+Scott
+Timothy
+William
+Aaron
+Brandon
+Calvin
+Damon
+Edgar
+Francis
+Gerald
+Harold
+Jeremy
+Keith
+Lawrence
+Mitchell
+Neil
+Philip
+Raymond
+Steven
+Trevor
+Wayne
+Arthur
+Bruce
+Cliff
+Dennis
+Ernest
+Franklin
+Glenn
+Howard
+Jason
+Kyle
+Leon
+Morgan
+Norman
+Paul
+Roger
+Shawn
+Todd
+Victor
+Wesley
+Xavier
+Aiden
+Brody
+Cody
+Dustin
+Elliot
+Frankie
+Garrett
+Harrison
+Isaiah
+Jordan
+Kenny
+Landon
+Maddox
+Noel
+Ollie
+Preston
+Riley
+Spencer
+Tyson
+Vince
+Wyatt
+Zayden
+Arius
+Brax
+Cypher
+Daxton
+Edrin
+Fenix
+Garrick
+Hadrian
+Izan
+Jorvik
+Kaelin
+Lucan
+Maelor
+Nerik
+Orlan
+Pryce
+Quorin
+Roderic
+Sable
+Talon
+Ulren
+Vex
+Wulfric
+Xavian
+Yorik
+Zeph
+Aric
+Branor
+Cairn
+Drex
+Eldric
+Faron
+Garek
+Harkin
+Iskander
+Jaxen
+Kerr
+Lior
+Marek
+Niven
+Orric
+Prynn
+Rorek
+Sorin
+Torin
+Ulric
+Varyn
+Weyrick
+Xeric
+Yalen
+Zarek
+Alaric
+Bastian
+Cedric
+Darian
+Evander
+Faelan
+Galen
+Hadric
+Ilyas
+Jareth
+Kaiden
+Lucius
+Merrick
+Nolan
+Orion
+Perrin
+Quade
+Ronan
+Silas
+Therin
+Ulric
+Valen
+Wren
+Xavian
+Yorin
+Zorin
+Arven
+Brayden
+Corwin
+Darian
+Edrick
+Faris
+Garron
+Harlan
+Isen
+Jarek
+Korin
+Larek
+Merrin
+Neris
+Orren
+Pavel
+Quill
+Riven
+Sylas
+Theron
+Ulan
+Varis
+Weylin
+Xavian
+Yaren
+Zorin
+Auron
+Brant
+Cyrus
+Rick 
+Morty
+

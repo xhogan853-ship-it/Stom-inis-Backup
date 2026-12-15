@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SCRIPT_DRAW_WITH_FACTION",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SCRIPT_DRAW_WITH_FACTION",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"char_attach_carried_weapon_visual",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"char_attach_carried_weapon_visual",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

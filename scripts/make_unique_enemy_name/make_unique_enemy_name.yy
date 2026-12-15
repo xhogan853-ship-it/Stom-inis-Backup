@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"make_unique_enemy_name",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"make_unique_enemy_name",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

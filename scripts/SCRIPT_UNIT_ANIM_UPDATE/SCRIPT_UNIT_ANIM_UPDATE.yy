@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SCRIPT_UNIT_ANIM_UPDATE",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SCRIPT_UNIT_ANIM_UPDATE",
+  "parent":{
+    "name":"Animations",
+    "path":"folders/Scripts/Animations.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
